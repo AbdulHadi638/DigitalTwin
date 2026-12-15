@@ -1,0 +1,84 @@
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x17 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:1
+load:0x3fff0030,len:1344
+load:0x40078000,len:13964
+load:0x40080400,len:3600
+entry 0x400805f0
+Scanning I2C bus...
+  NO I2C devices found (check SDA/SCL/VCC/GND on the INA219)
+INA219 not found - using SIMULATED current (current_src=sim)
+{"temp":19.6,"hum":71.1,"sound":0,"sound_avg":0,"busV":3.31,"current_mA":0.17,"power_mW":0.55,"current_src":"sim","load_state":0,"label":0,"ts":648}
+{"temp":19.6,"hum":71.4,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.19,"power_mW":0.64,"current_src":"sim","load_state":0,"label":0,"ts":2664}
+{"temp":19.6,"hum":71.9,"sound":61,"sound_avg":8,"busV":3.30,"current_mA":0.18,"power_mW":0.58,"current_src":"sim","load_state":0,"label":0,"ts":4680}
+{"temp":19.6,"hum":72.3,"sound":55,"sound_avg":7,"busV":3.31,"current_mA":0.18,"power_mW":0.61,"current_src":"sim","load_state":0,"label":0,"ts":6696}
+{"temp":19.6,"hum":72.9,"sound":4026,"sound_avg":182,"busV":3.29,"current_mA":0.16,"power_mW":0.54,"current_src":"sim","load_state":0,"label":0,"ts":8712}
+{"temp":19.6,"hum":72.7,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.24,"power_mW":0.81,"current_src":"sim","load_state":0,"label":0,"ts":10728}
+{"temp":19.6,"hum":72.5,"sound":48,"sound_avg":4,"busV":3.30,"current_mA":0.24,"power_mW":0.80,"current_src":"sim","load_state":0,"label":0,"ts":12744}
+{"temp":19.6,"hum":72.3,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":0.22,"power_mW":0.73,"current_src":"sim","load_state":0,"label":0,"ts":14760}
+{"temp":19.6,"hum":73.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.17,"power_mW":0.57,"current_src":"sim","load_state":0,"label":0,"ts":16776}
+{"temp":19.6,"hum":73.2,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.24,"power_mW":0.78,"current_src":"sim","load_state":0,"label":0,"ts":18792}
+{"temp":19.6,"hum":73.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":3.23,"power_mW":10.61,"current_src":"sim","load_state":1,"label":0,"ts":20808}
+{"temp":19.6,"hum":74.5,"sound":884,"sound_avg":222,"busV":3.29,"current_mA":4.37,"power_mW":14.40,"current_src":"sim","load_state":1,"label":0,"ts":22824}
+{"temp":19.6,"hum":75.8,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":6.25,"power_mW":20.58,"current_src":"sim","load_state":1,"label":0,"ts":24840}
+{"temp":19.7,"hum":76.7,"sound":164,"sound_avg":22,"busV":3.28,"current_mA":6.98,"power_mW":22.90,"current_src":"sim","load_state":1,"label":0,"ts":26856}
+{"temp":19.6,"hum":76.4,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":6.84,"power_mW":22.47,"current_src":"sim","load_state":1,"label":0,"ts":28872}
+{"temp":19.7,"hum":78.0,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":7.16,"power_mW":23.52,"current_src":"sim","load_state":1,"label":0,"ts":30888}
+{"temp":19.7,"hum":78.6,"sound":16,"sound_avg":0,"busV":3.27,"current_mA":7.68,"power_mW":25.13,"current_src":"sim","load_state":1,"label":0,"ts":32904}
+{"temp":19.7,"hum":78.3,"sound":44,"sound_avg":1,"busV":3.27,"current_mA":7.67,"power_mW":25.09,"current_src":"sim","load_state":1,"label":0,"ts":34920}
+{"temp":19.7,"hum":77.2,"sound":27,"sound_avg":0,"busV":3.27,"current_mA":8.00,"power_mW":26.18,"current_src":"sim","load_state":1,"label":0,"ts":36936}
+{"temp":19.7,"hum":76.0,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.97,"power_mW":26.12,"current_src":"sim","load_state":1,"label":0,"ts":38952}
+{"temp":19.7,"hum":74.8,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":5.22,"power_mW":17.20,"current_src":"sim","load_state":0,"label":0,"ts":40968}
+{"temp":19.7,"hum":73.7,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":3.41,"power_mW":11.22,"current_src":"sim","load_state":0,"label":0,"ts":42984}
+{"temp":19.7,"hum":72.8,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":2.31,"power_mW":7.60,"current_src":"sim","load_state":0,"label":0,"ts":45000}
+{"temp":19.8,"hum":73.5,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.60,"power_mW":5.27,"current_src":"sim","load_state":0,"label":0,"ts":47016}
+{"temp":19.8,"hum":73.4,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.14,"power_mW":3.76,"current_src":"sim","load_state":0,"label":0,"ts":49032}
+{"temp":19.8,"hum":73.8,"sound":82,"sound_avg":11,"busV":3.30,"current_mA":0.79,"power_mW":2.62,"current_src":"sim","load_state":0,"label":0,"ts":51048}
+{"temp":19.7,"hum":74.1,"sound":45,"sound_avg":3,"busV":3.29,"current_mA":0.57,"power_mW":1.89,"current_src":"sim","load_state":0,"label":0,"ts":53064}
+{"temp":19.8,"hum":74.0,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":0.44,"power_mW":1.46,"current_src":"sim","load_state":0,"label":0,"ts":55080}
+{"temp":19.8,"hum":74.8,"sound":71,"sound_avg":11,"busV":3.30,"current_mA":0.32,"power_mW":1.05,"current_src":"sim","load_state":0,"label":0,"ts":57096}
+{"temp":19.8,"hum":74.5,"sound":74,"sound_avg":11,"busV":3.30,"current_mA":0.27,"power_mW":0.90,"current_src":"sim","load_state":0,"label":0,"ts":59112}
+{"temp":19.8,"hum":74.1,"sound":80,"sound_avg":12,"busV":3.29,"current_mA":2.67,"power_mW":8.79,"current_src":"sim","load_state":1,"label":0,"ts":61128}
+{"temp":19.8,"hum":73.3,"sound":80,"sound_avg":12,"busV":3.29,"current_mA":4.92,"power_mW":16.20,"current_src":"sim","load_state":1,"label":0,"ts":63144}
+{"temp":19.8,"hum":72.9,"sound":4095,"sound_avg":2034,"busV":3.27,"current_mA":5.53,"power_mW":18.09,"current_src":"sim","load_state":1,"label":0,"ts":65160}
+{"temp":19.8,"hum":72.1,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":6.23,"power_mW":20.46,"current_src":"sim","load_state":1,"label":0,"ts":67176}
+{"temp":19.8,"hum":71.6,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.12,"power_mW":23.37,"current_src":"sim","load_state":1,"label":0,"ts":69192}
+{"temp":19.8,"hum":71.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":7.77,"power_mW":25.53,"current_src":"sim","load_state":1,"label":0,"ts":71208}
+{"temp":19.8,"hum":70.8,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.39,"power_mW":24.26,"current_src":"sim","load_state":1,"label":0,"ts":73224}
+{"temp":19.8,"hum":70.2,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":7.54,"power_mW":24.77,"current_src":"sim","load_state":1,"label":0,"ts":75240}
+{"temp":19.8,"hum":69.5,"sound":0,"sound_avg":0,"busV":3.27,"current_mA":7.84,"power_mW":25.62,"current_src":"sim","load_state":1,"label":0,"ts":77256}
+{"temp":19.8,"hum":69.0,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.98,"power_mW":26.16,"current_src":"sim","load_state":1,"label":0,"ts":79272}
+{"temp":19.8,"hum":68.9,"sound":0,"sound_avg":0,"busV":3.27,"current_mA":5.25,"power_mW":17.18,"current_src":"sim","load_state":0,"label":0,"ts":81288}
+{"temp":19.8,"hum":68.6,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":3.45,"power_mW":11.33,"current_src":"sim","load_state":0,"label":0,"ts":83304}
+{"temp":19.8,"hum":68.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":2.36,"power_mW":7.76,"current_src":"sim","load_state":0,"label":0,"ts":85320}
+{"temp":19.8,"hum":68.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.59,"power_mW":5.25,"current_src":"sim","load_state":0,"label":0,"ts":87336}
+{"temp":19.7,"hum":68.0,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.12,"power_mW":3.70,"current_src":"sim","load_state":0,"label":0,"ts":89352}
+{"temp":19.8,"hum":67.9,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.73,"power_mW":2.42,"current_src":"sim","load_state":0,"label":0,"ts":91368}
+{"temp":19.7,"hum":67.7,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":0.55,"power_mW":1.82,"current_src":"sim","load_state":0,"label":0,"ts":93384}
+{"temp":19.7,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":0.40,"power_mW":1.31,"current_src":"sim","load_state":0,"label":0,"ts":95400}
+{"temp":19.7,"hum":67.4,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.40,"power_mW":1.34,"current_src":"sim","load_state":0,"label":0,"ts":97416}
+{"temp":19.7,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.31,"current_mA":0.34,"power_mW":1.13,"current_src":"sim","load_state":0,"label":0,"ts":99432}
+{"temp":19.7,"hum":67.2,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":3.10,"power_mW":10.23,"current_src":"sim","load_state":1,"label":0,"ts":101448}
+{"temp":19.7,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":5.13,"power_mW":16.86,"current_src":"sim","load_state":1,"label":0,"ts":103464}
+{"temp":19.6,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":5.86,"power_mW":19.29,"current_src":"sim","load_state":1,"label":0,"ts":105480}
+{"temp":19.6,"hum":67.2,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":6.56,"power_mW":21.57,"current_src":"sim","load_state":1,"label":0,"ts":107496}
+{"temp":19.6,"hum":67.2,"sound":0,"sound_avg":0,"busV":3.27,"current_mA":6.95,"power_mW":22.76,"current_src":"sim","load_state":1,"label":0,"ts":109512}
+{"temp":19.6,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.27,"current_mA":7.46,"power_mW":24.40,"current_src":"sim","load_state":1,"label":0,"ts":111528}
+{"temp":19.6,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.32,"power_mW":23.99,"current_src":"sim","load_state":1,"label":0,"ts":113544}
+{"temp":19.6,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.91,"power_mW":25.93,"current_src":"sim","load_state":1,"label":0,"ts":115560}
+{"temp":19.6,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.28,"current_mA":7.85,"power_mW":25.72,"current_src":"sim","load_state":1,"label":0,"ts":117576}
+{"temp":19.5,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.27,"current_mA":7.57,"power_mW":24.75,"current_src":"sim","load_state":1,"label":0,"ts":119592}
+{"temp":19.5,"hum":67.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":5.24,"power_mW":17.23,"current_src":"sim","load_state":0,"label":0,"ts":121608}
+{"temp":19.5,"hum":67.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":3.50,"power_mW":11.50,"current_src":"sim","load_state":0,"label":0,"ts":123624}
+{"temp":19.5,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":2.27,"power_mW":7.49,"current_src":"sim","load_state":0,"label":0,"ts":125640}
+{"temp":19.5,"hum":67.4,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.56,"power_mW":5.16,"current_src":"sim","load_state":0,"label":0,"ts":127656}
+{"temp":19.5,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":1.05,"power_mW":3.47,"current_src":"sim","load_state":0,"label":0,"ts":129672}
+{"temp":19.5,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.83,"power_mW":2.73,"current_src":"sim","load_state":0,"label":0,"ts":131688}
+{"temp":19.5,"hum":67.3,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.54,"power_mW":1.77,"current_src":"sim","load_state":0,"label":0,"ts":133704}
+{"temp":19.4,"hum":67.4,"sound":0,"sound_avg":0,"busV":3.29,"current_mA":0.48,"power_mW":1.58,"current_src":"sim","load_state":0,"label":0,"ts":135720}
+{"temp":19.4,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.33,"power_mW":1.09,"current_src":"sim","load_state":0,"label":0,"ts":137736}
+{"temp":19.4,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":0.27,"power_mW":0.90,"current_src":"sim","load_state":0,"label":0,"ts":139752}
+{"temp":19.4,"hum":67.5,"sound":0,"sound_avg":0,"busV":3.30,"current_mA":3.12,"power_mW":10.29,"current_src":"sim","load_state":1,"label":0,"ts":141768}

@@ -1,0 +1,16 @@
+{
+  "session_01_baseline": {
+    "order": 1,
+    "role": "baseline",
+    "source": "data/raw/session_01_arduino_capture.txt",
+    "description": "First Arduino IDE capture (firmware hw_v8). Undisturbed room conditions; used to train the laptop ML baseline.",
+    "notes": "INA219 not detected at boot; current/voltage/power in this capture were simulated by the old firmware (electrical_source=firmware_sim_legacy)."
+  },
+  "session_02_humidity_event": {
+    "order": 2,
+    "role": "test",
+    "source": "data/raw/session_02_arduino_capture.txt",
+    "description": "Second Arduino IDE capture while handling the circuit: normal start, then the DHT22 saturates at 100 % RH with a ~5 C temperature rise (moisture/breath on the sensor) plus loud acoustic bursts. Held out for evaluation.",
+    "notes": "The capture's first line was corrupted by the serial monitor copy (30k duplicated fragments removed) and is skipped by the importer."
+  }
+}

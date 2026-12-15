@@ -1,0 +1,27 @@
+{
+  "name": "blockchain-digital-twin-integrity",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Blockchain-Based Digital Twin Data Integrity - Node.js side: dashboard server, MQTT fallback broker, Hardhat chain",
+  "scripts": {
+    "dashboard": "node dashboard/server.js",
+    "broker": "node broker/broker.js",
+    "chain": "hardhat node",
+    "compile": "hardhat compile",
+    "deploy": "hardhat run scripts/deploy.cjs --network localhost",
+    "test:chain": "hardhat test"
+  },
+  "dependencies": {
+    "aedes": "^0.51.3",
+    "chart.js": "^4.4.7",
+    "express": "^4.21.2",
+    "http-proxy-middleware": "^3.0.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.8",
+    "@nomicfoundation/hardhat-ethers": "^3.0.8",
+    "chai": "^4.5.0",
+    "ethers": "^6.13.4",
+    "hardhat": "^2.22.17"
+  }
+}

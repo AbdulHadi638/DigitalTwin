@@ -1,0 +1,18 @@
+# Python 3.11+  (tested with 3.11.0 on Windows 11)
+fastapi==0.165.2
+uvicorn[standard]==0.55.0
+paho-mqtt==2.2.0
+web3==8.0.0
+pyserial==3.5
+requests==2.34.2
+python-dotenv==1.2.4
+pandas==3.1.2
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+joblib==1.6.0
+matplotlib==3.11.2
+seaborn==0.13.2
+httpx==0.29.0
+pytest==9.2.0
+python-pptx==1.0.2
