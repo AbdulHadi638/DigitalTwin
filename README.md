@@ -7,6 +7,12 @@ authenticated (HMAC-SHA256), replay-protected, archived on IPFS and committed to
 
 **→ Setup and run instructions: [START_HERE.md](START_HERE.md)**
 
+## Screenshot
+
+![Digital Twin dashboard, Overview page: live device status, KPI cards, physical ESP32 twin mirrored by the virtual twin on the laptop, and the activity feed](docs/overview.jpg)
+
+*Overview page: ESP32 online, 27/27 batches anchored on-chain, Edge AI and laptop ML anomaly counts, and the physical ↔ virtual twin side by side.*
+
 | Stage | What runs | Where |
 |---|---|---|
 | Firmware + Edge AI | Arduino C++: sensing, rolling z-score anomaly detection, HMAC signing, signed-command handling | `firmware/esp32_digital_twin/` |
@@ -27,3 +33,4 @@ the INA219 is not operational, so electrical values are software-emulated and la
 Docs: [architecture](docs/architecture.md) · [security analysis](docs/security_threat_model.md) · [data dictionary](docs/data_dictionary.md)
 
 Tests: `npx.cmd hardhat test` (7 Solidity tests) · `.venv\Scripts\python -m pytest -q` (16 Python tests)
+
